@@ -9,7 +9,7 @@ no | Description | Priority
 xx | Can read FR NeTEx data #257| 1
 15 | Can read AT data (VDV 462) and create EPIP and GTFS (probably involves also #106)| 1
 16 | Can read italian data and create EPIP and GTFS | 1
-| Related explorer should work in the new setting | 2
+xx| Related explorer should work in the new setting | 2
 
 ## Issues to fix
 no | Description | Priority
