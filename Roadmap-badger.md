@@ -1,6 +1,6 @@
 # Version 1.1 badger
 
-# Features
+## Features
 Mostly get script_regression_v1.1.txt to run. It contains all relevant data sets
 
 no | Description | Priority
@@ -11,7 +11,7 @@ xx | Can read FR NeTEx data #257| 1
 16 | Can read italian data and create EPIP and GTFS | 1
 | Related explorer should work in the new setting | 2
 
-# Issues to fix
+## Issues to fix
 no | Description | Priority
 -- | -- | --
 #259 | Merging the data for coaches | 1
