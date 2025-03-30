@@ -14,7 +14,7 @@ no | Description | Priority
 ## Issues to fix
 no | Description | Priority
 -- | -- | --
-#259 | Merging the data for coaches | 1
+#259 | Merging the data for coaches | 5
 #197 | NoticeAssignments at the correct place for EPIP (if feasible) | 3
 #199 | Service Journey Interchanges | 2
 #214 #216 | Feedinfo stuff | 4
