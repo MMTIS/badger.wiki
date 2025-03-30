@@ -5,11 +5,11 @@ Mostly get script_regression_v1.1.txt to run. It contains all relevant data sets
 
 no | Description | Priority
 -- | -- | --
-13 | Can read SNCF data after preprocessing | 1
-xx | Can read FR NeTEx data #257| 1
-15 | Can read AT data (VDV 462) and create EPIP and GTFS (probably involves also #106)| 1
-16 | Can read italian data and create EPIP and GTFS | 1
-xx| Related explorer should work in the new setting | 2
+01 | Can read SNCF data (after preprocessing) and create EPIP / GTFS| 1
+02 | Can read FR NeTEx data #257 and can create EPIP / GTFS | 1
+03 | Can read AT data (VDV 462) and create EPIP and GTFS (probably involves also #106)| 1
+04 | Can read italian data and create EPIP and GTFS | 1
+05 | Related explorer should work in the new setting | 2
 
 ## Issues to fix
 no | Description | Priority
