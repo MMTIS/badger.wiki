@@ -1,6 +1,6 @@
 # Version 1.1 badger
 
-## Features
+## Core-Features
 Mostly get script_regression_v1.1.txt to run. It contains all relevant data sets
 
 no | Description | Priority
@@ -10,6 +10,8 @@ no | Description | Priority
 03 | Can read AT data (VDV 462) and create EPIP and GTFS (probably involves also #106)| 1
 04 | Can read italian data and create EPIP and GTFS | 1
 05 | Related explorer should work in the new setting | 2
+06 | Improve script runner | 2
+
 
 ## Issues to fix
 no | Description | Priority
