@@ -80,7 +80,7 @@ DuckDB Source->>DuckDB Target: Apply transformations and<br />introduce new obje
 
 DuckDB Target->>NeTEx XML Target: Query both databases<br />for the objects which the target<br />database has created, or<br />exists as-is in the source.<br /><br />execute: *_db_to_xml.py
 DuckDB Source->>NeTEx XML Target: .
-
+```
 ## Handling of Embeddings
 
 ## Handling of operating days
