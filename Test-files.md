@@ -47,3 +47,4 @@ Terms of Use: https://mobilitaetsverbuende.atlassian.net/wiki/spaces/DBP/pages/1
 
 - Testfile from Webpage:
 - Exampe file VVV:[20250224-2317_netex_vmobil_2025.zip](https://github.com/user-attachments/files/18965099/20250224-2317_netex_vmobil_2025.zip) 
+- 2025-08-11: example: [20250804-2148_netex_vmobil_2025.zip](https://github.com/user-attachments/files/21723014/20250804-2148_netex_vmobil_2025.zip)
