@@ -29,6 +29,7 @@ A simple NeTEx to show interchanges
 - Piemonte:
   - 5T old : [IT-ITC1-TRENITALIA_L1.xml.gz](https://github.com/user-attachments/files/18589535/IT-ITC1-TRENITALIA_L1.xml.gz)
   - [IT-ITC1-TRENITALIA_L1.xml.gz](https://github.com/user-attachments/files/21722348/IT-ITC1-TRENITALIA_L1.xml.gz)
+  - [IT-ITC1-CCA-NO_L1.xml.gz](https://github.com/user-attachments/files/21722695/IT-ITC1-CCA-NO_L1.xml.gz) 
 - Lombardy 2025-08-11:  
   - [IT-ITC4-TRENITALIA_126_L1.xml.gz](https://github.com/user-attachments/files/21719149/IT-ITC4-TRENITALIA_126_L1.xml.gz)
   - [IT-ITC4-TRENORD_336_L1.xml.gz](https://github.com/user-attachments/files/21719154/IT-ITC4-TRENORD_336_L1.xml.gz)
