@@ -25,8 +25,11 @@ A simple NeTEx to show interchanges
 - swiss4 example: [swiss4.zip](https://github.com/user-attachments/files/18593829/swiss4.zip)
 
 # Italy
-- Lombardy: [IT-ITC4-TRENITALIA_126_L1.xml.gz](https://github.com/user-attachments/files/18585826/IT-ITC4-TRENITALIA_126_L1.xml.gz) (not valid version-id)
+- (old) Lombardy: [IT-ITC4-TRENITALIA_126_L1.xml.gz](https://github.com/user-attachments/files/18585826/IT-ITC4-TRENITALIA_126_L1.xml.gz) (not valid version-id)
 - 5T: [IT-ITC1-TRENITALIA_L1.xml.gz](https://github.com/user-attachments/files/18589535/IT-ITC1-TRENITALIA_L1.xml.gz)
+- Lombardy 2025-08-11:  
+  - [IT-ITC4-TRENITALIA_126_L1.xml.gz](https://github.com/user-attachments/files/21719149/IT-ITC4-TRENITALIA_126_L1.xml.gz)
+  - [IT-ITC4-TRENORD_336_L1.xml.gz](https://github.com/user-attachments/files/21719154/IT-ITC4-TRENORD_336_L1.xml.gz)
 
 
 # Austria
