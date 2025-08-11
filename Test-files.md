@@ -30,6 +30,8 @@ A simple NeTEx to show interchanges
 - Lombardy 2025-08-11:  
   - [IT-ITC4-TRENITALIA_126_L1.xml.gz](https://github.com/user-attachments/files/21719149/IT-ITC4-TRENITALIA_126_L1.xml.gz)
   - [IT-ITC4-TRENORD_336_L1.xml.gz](https://github.com/user-attachments/files/21719154/IT-ITC4-TRENORD_336_L1.xml.gz)
+  - [IT-ITC4-COMO-FUNBUS_191_L1.xml.gz](https://github.com/user-attachments/files/21719780/IT-ITC4-COMO-FUNBUS_191_L1.xml.gz)
+
 
 
 # Austria
