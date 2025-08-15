@@ -4,6 +4,9 @@ The following files are used for testing
 Simple GTFS for the transform
 [swiss_mikro.zip](https://github.com/user-attachments/files/18201746/swiss_mikro.zip)
 
+# swiss tl
+- [swiss-tl.zip](https://github.com/user-attachments/files/21801570/swiss-tl.zip)
+
 # swiss_interchange.zip
 A simple NeTEx to show interchanges
 
