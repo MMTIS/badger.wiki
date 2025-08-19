@@ -43,6 +43,9 @@ A simple NeTEx to show interchanges
   - [IT-ITC4-AMSC_310_L1.xml.gz](https://github.com/user-attachments/files/21719886/IT-ITC4-AMSC_310_L1.xml.gz)  = VARESE
   - [IT-ITC4-MOVIBUS_274_L1.xml.gz](https://github.com/user-attachments/files/21719983/IT-ITC4-MOVIBUS_274_L1.xml.gz)
 
+- STA
+  - Bolanza (small corrections): [resource.zip](https://github.com/user-attachments/files/21854921/resource.zip)
+
 
 # Austria
 Data source: Mobilitätsverbünde Österreich OG – https.//data.mobilitaetsverbuende.at
