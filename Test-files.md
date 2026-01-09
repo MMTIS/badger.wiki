@@ -14,6 +14,7 @@ A simple NeTEx to show interchanges
 - correct one: [swiss_interchange.zip](https://github.com/user-attachments/files/18577272/swiss_interchange.zip)
 - with coordinates: [swiss_interchange.zip](https://github.com/user-attachments/files/18870701/swiss_interchange.zip)
 - Line referenced only through ResponsibilitySet to Operator: [swiss_interchange_resp_set_only.zip](https://github.com/user-attachments/files/18885408/swiss_interchange_resp_set_only.zip)
+[swiss_interchange.zip](https://github.com/user-attachments/files/24531737/swiss_interchange.zip)
 
 # NL examples
 - [NeTEx_TESO_TESO_20241112_20241112.xml.gz](https://github.com/user-attachments/files/18202156/NeTEx_TESO_TESO_20241112_20241112.xml.gz)
