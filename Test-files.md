@@ -9,7 +9,7 @@ Simple GTFS for the transform
 
 # swiss_interchange.zip
 A simple NeTEx to show interchanges
-- [swiss_interchange.zip](https://github.com/user-attachments/files/24689599/swiss_interchange.zip)
+- [swiss_interchange.zip](https://github.com/user-attachments/files/24689648/swiss_interchange.zip)
 
 
 # NL examples
