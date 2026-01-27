@@ -58,5 +58,5 @@ Data source: https://github.com/plannerstack/testset
 License: MIT https://github.com/plannerstack/testset/blob/master/LICENSE.txt
  - [1a.zip](https://github.com/user-attachments/files/24860255/1a.zip) (basic timetable, one operating day)
  - [1g1.zip](https://github.com/user-attachments/files/24885590/1g1.zip) (operating days)
- - [1g2.zip](https://github.com/user-attachments/files/24885597/1g2.zip) (operating calendar)
- - [1g3.zip](https://github.com/user-attachments/files/24885603/1g3.zip) (operating, minus exception)
+ - [1g2.zip](https://github.com/user-attachments/files/24887040/1g2.zip) (operating calendar)
+ - [1g3.zip](https://github.com/user-attachments/files/24887043/1g3.zip) (operating, minus exception)
