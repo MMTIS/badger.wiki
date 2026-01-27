@@ -56,5 +56,7 @@ Terms of Use: https://mobilitaetsverbuende.atlassian.net/wiki/spaces/DBP/pages/1
 # MMRI testset
 Data source: https://github.com/plannerstack/testset
 License: MIT https://github.com/plannerstack/testset/blob/master/LICENSE.txt
-[1a.zip](https://github.com/user-attachments/files/24860255/1a.zip)
-
+ - [1a.zip](https://github.com/user-attachments/files/24860255/1a.zip) (basic timetable, one operating day)
+ - [1g1.zip](https://github.com/user-attachments/files/24885590/1g1.zip) (operating days)
+ - [1g2.zip](https://github.com/user-attachments/files/24885597/1g2.zip) (operating calendar)
+ - [1g3.zip](https://github.com/user-attachments/files/24885603/1g3.zip) (operating, minus exception)
