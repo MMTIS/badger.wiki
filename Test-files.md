@@ -1,8 +1,9 @@
 The following files are used for testing
 
 # NL test file
+[nlsmall.zip](https://github.com/user-attachments/files/24975673/nlsmall.zip)
 
-[NL_small.zip](https://github.com/user-attachments/files/24975658/NL_small.zip)
+
 
 
 # swiss_mikro.zip
