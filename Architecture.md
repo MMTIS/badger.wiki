@@ -14,7 +14,42 @@ TODO
 There is a quirk in lmdb for Windows: It can't scale the file size automatically. This is now done in the program. However, due to the way we process stuff, we try to avoid it. So we estimate the size of the db from the input files.
 
 # Pipeline
-We consider everything a pipeline. Where the intermediate results are stored in lmdb databases.
+We consider everything a pipeline. Where the intermediate results are stored in lmdb databases and mdbx databases.
+We do some types of fixing in different locations in the input and sometimes in the database. In one exception we currently fix something in the GTFS output
+
+```
+@startuml
+(*) --> "Loading Defaults"
+note right: Setting reasonable values for all default elements
+
+if "is GTFS" then
+  --> "GTFS loading to LMDB"
+  "GTFS loading to LMDB" --> "LMDB convert to source MDBX"
+  "LMDB convert to source MDBX" --> "Transform to target MDBX"
+else
+   -->"NeTex_preproc_cleanup"
+   note left
+     Depends on the problems of the source file(s)
+     We may automate detection of problems.
+     Here we work on the XML files (even with zip and gzip)
+   end note
+   "NeTex_preproc_cleanup" --> "Load source MDBX"
+   note left: May depend on type of NeTEx
+endif
+
+"Load source MDBX" --> "Fix within source MDBX"
+note left 
+  Fixes depend on the problems of the source file(s). 
+  We may automate the detection of problems in the futre.
+end note
+"Fix within source MDBX" --> "Transform to target MDBX"
+"Transform to target MDBX" --> "Store to target format"
+"Store to target format" --> "Postprocessing (to be avoided)"
+"Postprocessing (to be avoided)" --> "Validate result" 
+"Validate result" --> (*)
+
+@enduml
+```
 
 ```mermaid
 sequenceDiagram
